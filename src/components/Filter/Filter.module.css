@@ -1,0 +1,17 @@
+.box {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.label {
+  font-weight: 700;
+}
+
+.input {
+  padding: 8px;
+  font: inherit;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
